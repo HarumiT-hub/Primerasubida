@@ -325,8 +325,9 @@ main #Sobrelapagina {
 }
 
 main #Sobrelapagina #hojas {
-  height: 180px;
-  width: 100%;
+  height: auto;
+  width: auto;
+  overflow: hidden;
 }
 
 main #Sobrelapagina #Everything {
@@ -883,7 +884,7 @@ main #ruta #todo_ruta img {
   width: 100%;
   max-width: 800px;
   height: auto;
-  min-height: 300px;
+  min-height: 200px;
   flex: 1 1 400px;
 }
 
@@ -904,7 +905,14 @@ main #turismo {
   background-position: center;
   background-size: cover;
 }
-
+@media (max-width: 600px){
+  main #turismo {
+  padding: 30px 10px 0px 10px;
+}
+main #turismo #textos_turismo {
+  padding: 10px;
+}
+}
 main #turismo #textos_turismo {
   display: flex;
   min-width: 370px;
@@ -916,6 +924,7 @@ main #turismo #textos_turismo {
   gap: 39px;
   flex: 1 0 0;
   max-width: 684px;
+  text-align: center;
 }
 
 
@@ -1362,8 +1371,15 @@ main #inscripcion {
   display: flex;
   justify-content: center;
   align-items: center;
+  overflow: hidden;
 }
-
+@media (max-width: 600px){
+  main #inscripcion {
+background-image: url(../img/incripcion\ \(cel\).jpg);
+background-position: left;
+background-position: center;
+  }
+}
 main #inscripcion #cuadro {
   background: linear-gradient(180deg, rgba(3, 32, 19, 0.75) 0%, rgba(10, 55, 55, 0.75) 100%);
   backdrop-filter: blur(10px);

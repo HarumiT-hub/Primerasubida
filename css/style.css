@@ -714,7 +714,10 @@ main #Categorías .cat_card:hover .overlay_hover span {
 @media (max-width: 900px) {
   main #Categorías .overlay_hover {
     opacity: 1;
+    width: 100%;
+    height: 100%;
     background: linear-gradient(90deg, rgba(0, 0, 0, 0.15) 0%, rgba(0, 0, 0, 0.65) 100%);
+      opacity: 0;
   }
 
   main #Categorías .overlay_hover span {
@@ -739,16 +742,18 @@ main #Categorías .cat_card:hover .overlay_hover span {
   main #Categorías #todo_categorias #text_categorias #Detalles_arriba {
     padding: 0;
   }
-
-  main #Categorías .cat_card {
-    height: 170px;
-  }
-
   main #Categorías .overlay_hover {
-    padding: 10px 24px;
+  display: flex;
+  width: 100%;
+  height: 100%;
+    background: linear-gradient(90deg, rgba(0, 0, 0, 0.15) 0%, rgba(0, 0, 0, 0.65) 100%);
+  backdrop-filter: blur(1px);
+  opacity: 0;
+}
+  main #Categorías .overlay_hover span{
+    font-size: 35px;
   }
 }
-
 /* ruta */
 main #ruta {
   display: flex;

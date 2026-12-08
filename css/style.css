@@ -325,9 +325,8 @@ main #Sobrelapagina {
 }
 
 main #Sobrelapagina #hojas {
-  height: auto;
-  width: auto;
-  overflow: hidden;
+width: 100%;
+height: auto;
 }
 
 main #Sobrelapagina #Everything {

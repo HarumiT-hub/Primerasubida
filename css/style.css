@@ -121,7 +121,7 @@ header nav #menu-btn {
   cursor: pointer;
 }
 
-@media (max-width: 992px) {
+@media (max-width: 990px) {
   #menu-btn {
     display: block !important;
   }
@@ -931,7 +931,6 @@ main #turismo #textos_turismo {
   text-align: center;
 }
 
-
 main #turismo #textos_turismo #titulos_turi {
   display: flex;
   width: 100%;
@@ -1364,14 +1363,15 @@ El primer trasform es el punto de partida y el ultimo donde finaliza el recorrid
 /* Inscripción */
 main #inscripcion {
   width: 100%;
+  height: 900px;
   min-height: 100vh;
   padding: 60px 24px;
   box-sizing: border-box;
   background-image: url(../img/montañas.png);
   background-repeat: no-repeat;
   background-position: left;
-  background-position-x: -600px;
-  background-size: cover;
+  /* background-position-x: 00px; */
+  /* background-size: cover; */
   display: flex;
   justify-content: center;
   align-items: center;
@@ -1382,6 +1382,7 @@ main #inscripcion {
 background-image: url(../img/incripcion\ \(cel\).jpg);
 background-position: left;
 background-position: center;
+background-size: cover;
   }
 }
 main #inscripcion #cuadro {
@@ -1677,5 +1678,5 @@ footer #creador span {
 
   .lista {
     align-items: center;
-  }
+}
 }

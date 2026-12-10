@@ -795,6 +795,7 @@ main #ruta #todo_ruta {
   align-self: stretch;
   flex-wrap: wrap;
   width: 100%;
+justify-content: center;
 }
 
 #text_ruta {

@@ -1107,7 +1107,8 @@ main #patrocinadores #textos_patrocinadores #texto_p {
   flex-direction: column;
   align-items: flex-start;
   max-width: min(650px, 100vw);
-  padding: 0 24px !important
+  padding: 0 24px !important;
+  align-items: center;
 }
 
 main #patrocinadores #textos_patrocinadores #texto_p #titulos_p {
